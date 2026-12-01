@@ -30,30 +30,29 @@
 </g>
 <text x="24" y="128" font-size="12" fill="#9198a1">Contributions per month</text>
 <line x1="24" y1="250.5" x2="816" y2="250.5" stroke="#30363d"/>
-<path d="M30.0,250 V250.0 Q30.0,248.0 32.0,248.0 H82.0 Q84.0,248.0 84.0,250.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.40s"><title>2025-12: 6</title></path>
-<text x="57.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Dec</text>
-<path d="M96.0,250 V244.8 Q96.0,240.8 100.0,240.8 H146.0 Q150.0,240.8 150.0,244.8 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.46s"><title>2026-01: 73</title></path>
-<text x="123.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jan</text>
-<path d="M162.0,250 V219.9 Q162.0,215.9 166.0,215.9 H212.0 Q216.0,215.9 216.0,219.9 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.52s"><title>2026-02: 272</title></path>
-<text x="189.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Feb</text>
-<path d="M228.0,250 V236.3 Q228.0,232.3 232.0,232.3 H278.0 Q282.0,232.3 282.0,236.3 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.58s"><title>2026-03: 141</title></path>
-<text x="255.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Mar</text>
-<path d="M294.0,250 V243.5 Q294.0,239.5 298.0,239.5 H344.0 Q348.0,239.5 348.0,243.5 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.64s"><title>2026-04: 84</title></path>
-<text x="321.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Apr</text>
-<path d="M360.0,250 V250.0 Q360.0,246.4 363.6,246.4 H410.4 Q414.0,246.4 414.0,250.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.70s"><title>2026-05: 29</title></path>
-<text x="387.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">May</text>
-<path d="M426.0,250 V233.9 Q426.0,229.9 430.0,229.9 H476.0 Q480.0,229.9 480.0,233.9 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.76s"><title>2026-06: 160</title></path>
-<text x="453.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jun</text>
-<path d="M492.0,250 V244.0 Q492.0,240.0 496.0,240.0 H542.0 Q546.0,240.0 546.0,244.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.82s"><title>2026-07: 80</title></path>
-<text x="519.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jul</text>
-<path d="M558.0,250 V229.5 Q558.0,225.5 562.0,225.5 H608.0 Q612.0,225.5 612.0,229.5 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.88s"><title>2026-08: 195</title></path>
-<text x="585.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Aug</text>
-<path d="M624.0,250 V160.0 Q624.0,156.0 628.0,156.0 H674.0 Q678.0,156.0 678.0,160.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.94s"><title>2026-09: 749</title></path>
-<text x="651.0" y="150.0" font-size="12" text-anchor="middle" class="fade" style="animation-delay:1.3s" fill="#e6edf3">749</text>
-<text x="651.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Sep</text>
-<path d="M690.0,250 V198.4 Q690.0,194.4 694.0,194.4 H740.0 Q744.0,194.4 744.0,198.4 V250 Z" fill="#3fb950" class="grow" style="animation-delay:1.00s"><title>2026-10: 443</title></path>
-<text x="717.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Oct</text>
-<path d="M756.0,250 V177.7 Q756.0,173.7 760.0,173.7 H806.0 Q810.0,173.7 810.0,177.7 V250 Z" fill="#3fb950" class="grow" style="animation-delay:1.06s"><title>2026-11: 608</title></path>
-<text x="783.0" y="167.7" font-size="12" text-anchor="middle" class="fade" style="animation-delay:1.3s" fill="#e6edf3">608</text>
-<text x="783.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Nov</text>
+<path d="M30.0,250 V244.8 Q30.0,240.8 34.0,240.8 H80.0 Q84.0,240.8 84.0,244.8 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.40s"><title>2026-01: 73</title></path>
+<text x="57.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jan</text>
+<path d="M96.0,250 V219.9 Q96.0,215.9 100.0,215.9 H146.0 Q150.0,215.9 150.0,219.9 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.46s"><title>2026-02: 272</title></path>
+<text x="123.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Feb</text>
+<path d="M162.0,250 V236.3 Q162.0,232.3 166.0,232.3 H212.0 Q216.0,232.3 216.0,236.3 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.52s"><title>2026-03: 141</title></path>
+<text x="189.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Mar</text>
+<path d="M228.0,250 V243.5 Q228.0,239.5 232.0,239.5 H278.0 Q282.0,239.5 282.0,243.5 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.58s"><title>2026-04: 84</title></path>
+<text x="255.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Apr</text>
+<path d="M294.0,250 V250.0 Q294.0,246.4 297.6,246.4 H344.4 Q348.0,246.4 348.0,250.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.64s"><title>2026-05: 29</title></path>
+<text x="321.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">May</text>
+<path d="M360.0,250 V233.9 Q360.0,229.9 364.0,229.9 H410.0 Q414.0,229.9 414.0,233.9 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.70s"><title>2026-06: 160</title></path>
+<text x="387.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jun</text>
+<path d="M426.0,250 V244.0 Q426.0,240.0 430.0,240.0 H476.0 Q480.0,240.0 480.0,244.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.76s"><title>2026-07: 80</title></path>
+<text x="453.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Jul</text>
+<path d="M492.0,250 V229.5 Q492.0,225.5 496.0,225.5 H542.0 Q546.0,225.5 546.0,229.5 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.82s"><title>2026-08: 195</title></path>
+<text x="519.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Aug</text>
+<path d="M558.0,250 V160.0 Q558.0,156.0 562.0,156.0 H608.0 Q612.0,156.0 612.0,160.0 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.88s"><title>2026-09: 749</title></path>
+<text x="585.0" y="150.0" font-size="12" text-anchor="middle" class="fade" style="animation-delay:1.3s" fill="#e6edf3">749</text>
+<text x="585.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Sep</text>
+<path d="M624.0,250 V198.4 Q624.0,194.4 628.0,194.4 H674.0 Q678.0,194.4 678.0,198.4 V250 Z" fill="#3fb950" class="grow" style="animation-delay:0.94s"><title>2026-10: 443</title></path>
+<text x="651.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Oct</text>
+<path d="M690.0,250 V177.7 Q690.0,173.7 694.0,173.7 H740.0 Q744.0,173.7 744.0,177.7 V250 Z" fill="#3fb950" class="grow" style="animation-delay:1.00s"><title>2026-11: 608</title></path>
+<text x="717.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Nov</text>
+<text x="783.0" y="244.0" font-size="12" text-anchor="middle" class="fade" style="animation-delay:1.3s" fill="#e6edf3">0</text>
+<text x="783.0" y="268" font-size="11" text-anchor="middle" fill="#9198a1">Dec</text>
 </svg>
